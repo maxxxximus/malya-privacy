@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Політика конфіденційності — Маля</title>
+  <style>
+    :root {
+      --cream: #FBF6F1;
+      --ink: #3D3733;
+      --coral: #E08D79;
+      --sage: #8FA98F;
+      --muted: #8A817A;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+      font-size: 17px;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    h1 {
+      font-size: 28px;
+      line-height: 1.3;
+      margin: 0 0 8px;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 32px;
+    }
+    h2 {
+      font-size: 21px;
+      margin: 40px 0 12px;
+      color: var(--ink);
+      border-bottom: 2px solid var(--coral);
+      padding-bottom: 6px;
+      display: inline-block;
+    }
+    h3 { font-size: 17px; margin: 24px 0 8px; }
+    ul { padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin: 16px 0;
+      box-shadow: 0 1px 3px rgba(61,55,51,0.08);
+    }
+    .highlight {
+      background: #F2F7F2;
+      border-left: 4px solid var(--sage);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin: 16px 0;
+    }
+    a { color: var(--coral); }
+    table { border-collapse: collapse; width: 100%; font-size: 15px; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #EFE7DF; vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; }
+    .en { margin-top: 64px; padding-top: 32px; border-top: 2px dashed #E5DBD1; }
+    .en h2 { border-bottom-color: var(--sage); }
+    footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Політика конфіденційності застосунку «Маля»</h1>
+  <p class="updated">Чинна з: 9 червня 2026 р. · Версія 1.0</p>
+
+  <div class="highlight">
+    <strong>Коротко:</strong> ваші дані про вагітність і здоров'я зберігаються локально на вашому
+    пристрої. Ми не продаємо дані, не показуємо рекламу і не використовуємо рекламні трекери.
+    На сервер потрапляє мінімум: анонімний ідентифікатор і — лише якщо ви ввімкнули режим
+    «Команда» — поточний тиждень вагітності та настрій.
+  </div>
+
+  <h2>1. Хто ми</h2>
+  <p>
+    «Маля» — мобільний застосунок для iOS, теплий компаньйон вагітності для мами, її партнера
+    та підготовки до візитів до лікаря. Розробник і контролер даних: <strong>Максим Жук</strong>
+    (незалежний розробник). Контакт із будь-яких питань щодо приватності:
+    <a href="mailto:avtoritiet@gmail.com">avtoritiet@gmail.com</a>.
+  </p>
+  <p>
+    «Маля» — інформаційний застосунок. Він не є медичним виробом і не замінює консультацію лікаря.
+  </p>
+
+  <h2>2. Які дані ми обробляємо і де вони зберігаються</h2>
+
+  <div class="card">
+    <h3>Дані здоров'я та записи — локально на вашому пристрої</h3>
+    <p>
+      Усе, що ви записуєте в застосунку — вага, артеріальний тиск, глюкоза, рухи малюка, перейми,
+      настрій, записи щоденника, фото животика, медичні документи в архіві, нотатки про візити —
+      зберігається <strong>лише локально на вашому iPhone</strong>. Ці дані не передаються на наші
+      сервери і недоступні нам.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Анонімний ідентифікатор</h3>
+    <p>
+      Для роботи синхронізації з партнером застосунок створює випадковий анонімний ідентифікатор
+      (без імені, email, телефону). Він зберігається в нашій базі даних
+      (<strong>Supabase, регіон ЄС — Ірландія</strong>) і не дозволяє встановити вашу особу.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Режим «Команда» (партнер) — лише тиждень і настрій</h3>
+    <p>
+      Якщо ви свідомо вмикаєте режим «Команда» і з'єднуєтеся з партнером за кодом або QR,
+      на сервер (Supabase, ЄС — Ірландія) передається <strong>лише</strong>: поточний тиждень
+      вагітності та ваш настрій. Партнер не бачить ні ваших показників здоров'я, ні щоденника,
+      ні документів, ні фото. Ви можете розірвати з'єднання будь-коли в налаштуваннях.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Фото документів та AI-сканер — обробка без збереження</h3>
+    <p>
+      Коли ви скануєте медичний документ або ставите запитання AI-помічнику, відповідні дані
+      (фото документа, текст запитання) передаються для обробки через захищене з'єднання до
+      AI-сервісу <strong>Anthropic</strong> (Claude API). Обробка <strong>ефемерна</strong>:
+      дані використовуються тільки для формування відповіді й <strong>не зберігаються</strong>
+      на наших серверах. Результат сканування зберігається лише локально на вашому пристрої.
+    </p>
+  </div>
+
+  <h2>3. Чого ми НЕ робимо</h2>
+  <ul>
+    <li><strong>Не продаємо</strong> і не передаємо ваші дані третім сторонам у комерційних цілях.</li>
+    <li><strong>Не показуємо рекламу</strong> і не вбудовуємо рекламні SDK.</li>
+    <li><strong>Не використовуємо трекери</strong> та крос-апну аналітику (немає Facebook SDK, Google Analytics тощо).</li>
+    <li><strong>Не вимагаємо акаунта</strong>: ні email, ні телефону, ні імені.</li>
+    <li><strong>Не використовуємо</strong> ваші дані для навчання AI-моделей.</li>
+  </ul>
+
+  <h2>4. Сервіси, які ми використовуємо</h2>
+  <table>
+    <tr><th>Сервіс</th><th>Навіщо</th><th>Які дані</th><th>Де</th></tr>
+    <tr>
+      <td>Supabase</td>
+      <td>Синхронізація з партнером</td>
+      <td>Анонімний ID, тиждень, настрій</td>
+      <td>ЄС (Ірландія)</td>
+    </tr>
+    <tr>
+      <td>Anthropic (Claude API)</td>
+      <td>AI-помічник, сканер документів</td>
+      <td>Текст запитання / фото документа — ефемерно, без збереження</td>
+      <td>Обробка за політиками Anthropic</td>
+    </tr>
+    <tr>
+      <td>Apple (App Store, StoreKit)</td>
+      <td>Встановлення, покупки</td>
+      <td>Обробляє Apple за власною політикою</td>
+      <td>—</td>
+    </tr>
+  </table>
+
+  <h2>5. Ваші права</h2>
+  <ul>
+    <li><strong>Видалення даних:</strong> оскільки записи зберігаються локально, видалення застосунку
+      з пристрою видаляє всі ваші записи. Щоб видалити серверні дані (анонімний ID і дані режиму
+      «Команда»), напишіть нам на <a href="mailto:avtoritiet@gmail.com">avtoritiet@gmail.com</a> —
+      видалимо протягом 30 днів.</li>
+    <li><strong>Доступ і виправлення:</strong> усі свої записи ви бачите й редагуєте безпосередньо
+      в застосунку.</li>
+    <li><strong>Відключення партнера:</strong> будь-коли в налаштуваннях — синхронізація
+      припиняється одразу.</li>
+    <li>Якщо ви перебуваєте в ЄС/ЄЕЗ, ви також маєте права за GDPR (доступ, виправлення, видалення,
+      обмеження обробки, заперечення, перенесення даних, скарга до наглядового органу).</li>
+  </ul>
+
+  <h2>6. Безпека</h2>
+  <p>
+    Дані на пристрої захищені системними механізмами iOS (шифрування пристрою, захист паролем/Face ID).
+    Передача даних на сервери відбувається виключно через шифроване з'єднання (HTTPS/TLS).
+  </p>
+
+  <h2>7. Діти</h2>
+  <p>
+    Застосунок призначений для дорослих користувачок і користувачів. Ми свідомо не збираємо
+    дані осіб віком до 16 років.
+  </p>
+
+  <h2>8. Зміни цієї політики</h2>
+  <p>
+    Якщо політика зміниться, ми оновимо цю сторінку й дату «Чинна з». Суттєві зміни додатково
+    повідомимо в застосунку.
+  </p>
+
+  <h2>9. Контакт</h2>
+  <p>
+    З будь-яких питань щодо приватності: <a href="mailto:avtoritiet@gmail.com">avtoritiet@gmail.com</a>
+  </p>
+
+  <!-- ===================== English summary ===================== -->
+  <div class="en">
+    <h2>Privacy Policy — English Summary</h2>
+    <p><em>Malya ("Маля") — Ukrainian pregnancy companion app for iOS. Effective: June 9, 2026.</em></p>
+    <ul>
+      <li><strong>Your health data stays on your device.</strong> Weight, blood pressure, glucose,
+        kicks, contractions, mood, diary, belly photos and medical documents are stored locally
+        on your iPhone only. We cannot access them.</li>
+      <li><strong>Anonymous ID only.</strong> No account, no email, no phone number. A random
+        anonymous identifier is stored on Supabase (EU — Ireland) to enable partner pairing.</li>
+      <li><strong>Partner mode shares only two things:</strong> current pregnancy week and mood —
+        nothing else. You can disconnect at any time.</li>
+      <li><strong>AI features are ephemeral.</strong> Document photos and AI questions are processed
+        via the Anthropic API to generate a response and are not stored on our servers. We do not
+        use your data to train AI models.</li>
+      <li><strong>No ads, no trackers, no data selling.</strong> No third-party advertising or
+        analytics SDKs.</li>
+      <li><strong>Deletion:</strong> deleting the app deletes all local data. To delete server-side
+        data (anonymous ID, partner sync), email
+        <a href="mailto:avtoritiet@gmail.com">avtoritiet@gmail.com</a> — handled within 30 days.</li>
+      <li><strong>EU/EEA users</strong> have full GDPR rights (access, rectification, erasure,
+        restriction, objection, portability, complaint to a supervisory authority).</li>
+      <li>Malya is an informational app, not a medical device, and does not replace consultation
+        with your doctor.</li>
+    </ul>
+    <p>Data controller: Maksym Zhuk (independent developer). Contact:
+      <a href="mailto:avtoritiet@gmail.com">avtoritiet@gmail.com</a></p>
+  </div>
+
+  <footer>© 2026 Maksym Zhuk · Маля — теплий компаньйон вагітності</footer>
+</div>
+</body>
+</html>
