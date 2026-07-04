@@ -74,13 +74,14 @@
 <div class="wrap">
 
   <h1>Політика конфіденційності застосунку «Маля»</h1>
-  <p class="updated">Чинна з: 9 червня 2026 р. · Версія 1.0</p>
+  <p class="updated">Чинна з: 5 липня 2026 р. · Версія 1.1</p>
 
   <div class="highlight">
     <strong>Коротко:</strong> ваші дані про вагітність і здоров'я зберігаються локально на вашому
     пристрої. Ми не продаємо дані, не показуємо рекламу і не використовуємо рекламні трекери.
     На сервер потрапляє мінімум: анонімний ідентифікатор і — лише якщо ви ввімкнули режим
-    «Команда» — поточний тиждень вагітності та настрій.
+    «Команда» — ті категорії, якими ви самі вирішили поділитися з партнером (тиждень, настрій,
+    та опційно інші показники й документи медархіву).
   </div>
 
   <h2>1. Хто ми</h2>
@@ -116,12 +117,28 @@
   </div>
 
   <div class="card">
-    <h3>Режим «Команда» (партнер) — лише тиждень і настрій</h3>
+    <h3>Режим «Команда» (партнер) — лише те, що ви обрали</h3>
     <p>
       Якщо ви свідомо вмикаєте режим «Команда» і з'єднуєтеся з партнером за кодом або QR,
-      на сервер (Supabase, ЄС — Ірландія) передається <strong>лише</strong>: поточний тиждень
-      вагітності та ваш настрій. Партнер не бачить ні ваших показників здоров'я, ні щоденника,
-      ні документів, ні фото. Ви можете розірвати з'єднання будь-коли в налаштуваннях.
+      на сервер (Supabase, ЄС — Ірландія) передаються <strong>лише обрані вами категорії</strong>.
+      За замовчуванням: поточний тиждень вагітності та настрій. Опційно (кожна категорія має
+      окремий перемикач у «Що ділиться з партнером»): рухи малюка, вага, тиск, прийом
+      вітамінів, найближчі візити. Щоденник і фото животика партнер не бачить ніколи.
+      Ви можете вимкнути будь-яку категорію або розірвати з'єднання будь-коли в налаштуваннях.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Спільний медархів (опційно, вимкнено за замовчуванням)</h3>
+    <p>
+      Якщо ви ввімкнете перемикач <strong>«Медархів»</strong> у налаштуваннях спільного доступу,
+      копії ваших збережених медичних документів (фото аналізів, PDF) завантажуються в
+      <strong>приватне захищене сховище</strong> (Supabase Storage, ЄС — Ірландія) і стають
+      видимі <strong>лише вашому з'єднаному партнеру</strong>. Партнер також може додавати
+      документи у спільний архів. Доступ можливий тільки через захищені підписані посилання;
+      сторонні особи доступу не мають. <strong>Вимкнення перемикача видаляє ваші документи
+      з сервера</strong> (локальні копії залишаються на пристрої). Видалення акаунта видаляє
+      всі документи спільного архіву назавжди.
     </p>
   </div>
 
@@ -151,7 +168,15 @@
     <tr>
       <td>Supabase</td>
       <td>Синхронізація з партнером</td>
-      <td>Анонімний ID, тиждень, настрій</td>
+      <td>Анонімний ID + обрані вами категорії (тиждень, настрій; опційно вага, тиск, рухи,
+          вітаміни, візити)</td>
+      <td>ЄС (Ірландія)</td>
+    </tr>
+    <tr>
+      <td>Supabase Storage</td>
+      <td>Спільний медархів (лише якщо ввімкнено «Медархів»)</td>
+      <td>Копії медичних документів — доступні тільки вам і з'єднаному партнеру; видаляються
+          при вимкненні перемикача чи видаленні акаунта</td>
       <td>ЄС (Ірландія)</td>
     </tr>
     <tr>
@@ -215,8 +240,14 @@
         on your iPhone only. We cannot access them.</li>
       <li><strong>Anonymous ID only.</strong> No account, no email, no phone number. A random
         anonymous identifier is stored on Supabase (EU — Ireland) to enable partner pairing.</li>
-      <li><strong>Partner mode shares only two things:</strong> current pregnancy week and mood —
-        nothing else. You can disconnect at any time.</li>
+      <li><strong>Partner mode shares only what you choose:</strong> pregnancy week and mood by
+        default; optionally (each with its own toggle) weight, blood pressure, baby kicks,
+        vitamins and upcoming visits. You can disconnect at any time.</li>
+      <li><strong>Shared medical vault is opt-in (off by default).</strong> If you enable the
+        «Медархів» toggle, copies of your saved medical documents are stored in a private
+        Supabase Storage bucket (EU — Ireland), visible only to you and your linked partner
+        (who can also upload). Turning the toggle off removes your documents from the server;
+        deleting your account removes everything.</li>
       <li><strong>AI features are ephemeral.</strong> Document photos and AI questions are processed
         via the Anthropic API to generate a response and are not stored on our servers. We do not
         use your data to train AI models.</li>
