@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Маля(та), теплий компаньйон вагітності</title>
+<meta name="description" content="Маля(та), застосунок-компаньйон вагітності українською. Тиждень за тижнем, AI-помічниця, медархів із наскрізним шифруванням. Дані живуть на вашому телефоні.">
+<meta property="og:title" content="Маля(та), теплий компаньйон вагітності">
+<meta property="og:description" content="Вся вагітність в одному теплому застосунку. Приватність за дизайном.">
+<meta property="og:image" content="store-1.png">
+<style>
+  :root{
+    --cream:#FBF6F1; --cream-2:#F7ECE4; --paper:#FFFFFF;
+    --coral:#E08D79; --coral-deep:#D4847A; --sage:#9BB5A0; --peach:#F5D5C8;
+    --ink:#3B322D; --muted:#8A7F76; --line:#EADFD5;
+    --shadow:32px 60px rgba(184,110,96,.20);
+    --maxw:1180px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --cream:#16120F; --cream-2:#1D1814; --paper:#221D19;
+      --coral:#E8A89B; --coral-deep:#E59A8E; --sage:#A6C4AB; --peach:#3B2D26;
+      --ink:#F2EBE4; --muted:#B4A89F; --line:#2E2620;
+      --shadow:32px 70px rgba(0,0,0,.5);
+    }
+  }
+  *{box-sizing:border-box;margin:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--cream); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  .serif{font-family:Georgia,"Times New Roman",serif}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+
+  /* nav */
+  header.nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);
+    background:color-mix(in srgb,var(--cream) 82%,transparent);border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px}
+  .brand .dot{width:30px;height:30px;border-radius:9px;background:
+    radial-gradient(120% 120% at 30% 20%,var(--peach),var(--coral));display:grid;place-items:center;
+    color:#fff;font-size:16px}
+  .btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;
+    padding:11px 20px;border-radius:999px;background:var(--coral);color:#fff;
+    text-decoration:none;transition:transform .15s ease,filter .15s ease}
+  .btn:hover{filter:brightness(1.04)} .btn:active{transform:translateY(1px)}
+  .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--coral)}
+
+  /* hero */
+  .hero{padding:64px 0 40px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+  .eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral-deep);
+    font-weight:700;margin-bottom:18px}
+  h1.title{font-size:clamp(38px,5.4vw,68px);line-height:1.04;letter-spacing:-.5px;font-weight:700}
+  .hero p.lede{font-size:20px;color:var(--muted);margin:22px 0 30px;max-width:30ch}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .hero-note{font-size:14px;color:var(--muted);margin-top:18px;display:flex;align-items:center;gap:8px}
+  .hero-shot{justify-self:center;width:min(360px,80%);border-radius:40px;overflow:hidden;
+    box-shadow:0 var(--shadow);outline:6px solid var(--paper);outline-offset:-2px;background:var(--paper)}
+
+  /* generic section */
+  section.feat{padding:60px 0}
+  .feat-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+  .feat-grid.rev .copy{order:2}
+  .feat h2{font-size:clamp(28px,3.4vw,42px);line-height:1.1;letter-spacing:-.4px;font-weight:700}
+  .feat p{font-size:18px;color:var(--muted);margin-top:16px;max-width:46ch}
+  .feat .shot{justify-self:center;width:min(320px,78%);border-radius:34px;overflow:hidden;
+    box-shadow:0 22px 60px rgba(184,110,96,.16);outline:5px solid var(--paper);outline-offset:-2px;background:var(--paper)}
+  @media (prefers-color-scheme: dark){.feat .shot{box-shadow:0 22px 60px rgba(0,0,0,.45)}}
+  ul.ticks{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+  ul.ticks li{display:flex;gap:12px;font-size:16px;color:var(--ink)}
+  ul.ticks li b{color:var(--coral-deep);font-size:18px;line-height:1.4}
+
+  /* privacy band */
+  .privacy{background:var(--cream-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    padding:70px 0;margin:20px 0}
+  .privacy .head{text-align:center;max-width:640px;margin:0 auto 44px}
+  .privacy h2{font-size:clamp(28px,3.4vw,44px);line-height:1.1;font-weight:700}
+  .privacy .head p{color:var(--muted);font-size:18px;margin-top:16px}
+  .pcards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .pcard{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:26px}
+  .pcard .ic{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:22px;
+    background:var(--peach);color:var(--coral-deep);margin-bottom:16px}
+  .pcard h3{font-size:19px;font-weight:700}
+  .pcard p{color:var(--muted);font-size:15.5px;margin-top:8px}
+
+  /* final cta */
+  .final{padding:80px 0;text-align:center}
+  .final h2{font-size:clamp(30px,4vw,52px);line-height:1.06;font-weight:700;letter-spacing:-.4px}
+  .final p{color:var(--muted);font-size:19px;margin:18px auto 30px;max-width:34ch}
+
+  footer{border-top:1px solid var(--line);padding:40px 0;color:var(--muted);font-size:14.5px}
+  .foot-in{display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center;justify-content:space-between}
+  footer a{color:var(--muted);text-decoration:none;border-bottom:1px solid transparent}
+  footer a:hover{color:var(--coral-deep);border-bottom-color:var(--coral-deep)}
+  .foot-links{display:flex;gap:22px;flex-wrap:wrap}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.16,1,.3,1)}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion: reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+  @media (max-width:860px){
+    .hero-grid,.feat-grid{grid-template-columns:1fr;gap:32px}
+    .feat-grid.rev .copy{order:0}
+    .hero{padding:40px 0 20px}
+    .pcards{grid-template-columns:1fr}
+    .hero p.lede{max-width:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <div class="brand"><span class="dot">🤍</span> Маля(та)</div>
+    <a class="btn" href="https://apps.apple.com/app/id6778955427">Завантажити</a>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero"><div class="wrap hero-grid">
+    <div class="copy reveal">
+      <div class="eyebrow">Компаньйон вагітності</div>
+      <h1 class="title serif">Вся вагітність <br>в одному теплому застосунку</h1>
+      <p class="lede">Тиждень за тижнем, поради, аналізи й нагадування. Українською, дбайливо, поруч із вами.</p>
+      <div class="hero-cta">
+        <a class="btn" href="https://apps.apple.com/app/id6778955427">Завантажити в App Store</a>
+        <a class="btn ghost" href="#privacy">Про приватність</a>
+      </div>
+      <div class="hero-note">🔒 Дані живуть на вашому телефоні. Без реклами й трекерів.</div>
+    </div>
+    <div class="hero-shot reveal"><img src="store-1.png" alt="Головний екран застосунку: тиждень вагітності, малюк, розмір і відлік до зустрічі" loading="eager"></div>
+  </div></section>
+
+  <!-- FEATURE 1: AI -->
+  <section class="feat"><div class="wrap feat-grid">
+    <div class="copy reveal">
+      <h2 class="serif">AI-помічниця, що розуміє українською</h2>
+      <p>Запитайте про самопочуття, аналізи чи харчування, текстом або голосом. Тепла, зрозуміла відповідь за кілька секунд.</p>
+      <ul class="ticks">
+        <li><b>🎤</b> Голосовий ввід замість друку</li>
+        <li><b>🌙</b> Відповіді з турботою, не сухо</li>
+        <li><b>🩺</b> Завжди нагадує звірятися з лікарем</li>
+      </ul>
+    </div>
+    <div class="shot reveal"><img src="store-2.png" alt="Екран AI-помічниці з розмовою про самопочуття" loading="lazy"></div>
+  </div></section>
+
+  <!-- FEATURE 2: health (reversed) -->
+  <section class="feat"><div class="wrap feat-grid rev">
+    <div class="copy reveal">
+      <h2 class="serif">Здоров'я під рукою</h2>
+      <p>Вага, тиск, рухи малюка, настрій і вітаміни, у зрозумілих записах і графіках. Наговоріть візит голосом, і він з'явиться в календарі з нагадуванням заздалегідь.</p>
+      <ul class="ticks">
+        <li><b>📈</b> Прості трекери без зайвого</li>
+        <li><b>🗓️</b> Візити голосом, з нагадуванням про аналізи й документи</li>
+      </ul>
+    </div>
+    <div class="shot reveal"><img src="store-3.png" alt="Екран здоров'я з трекерами" loading="lazy"></div>
+  </div></section>
+
+  <!-- FEATURE 3: vault -->
+  <section class="feat"><div class="wrap feat-grid">
+    <div class="copy reveal">
+      <h2 class="serif">Медархів, який бачите тільки ви</h2>
+      <p>Скануйте аналізи й висновки, зберігайте в одному місці й діліться з партнером. Документи шифруються наскрізно (E2E), тож прочитати їх не можемо навіть ми.</p>
+      <ul class="ticks">
+        <li><b>🔐</b> Наскрізне шифрування документів</li>
+        <li><b>👫</b> Спільний доступ лише для вашого партнера</li>
+      </ul>
+    </div>
+    <div class="shot reveal"><img src="store-4.png" alt="Екран медичного архіву з документами" loading="lazy"></div>
+  </div></section>
+
+  <!-- FEATURE 4: nutrition (reversed) -->
+  <section class="feat"><div class="wrap feat-grid rev">
+    <div class="copy reveal">
+      <h2 class="serif">Що їсти цього тижня</h2>
+      <p>Меню дня та поради з харчування для кожного тижня вагітності, зі списками того, чого більше, а чого краще уникати.</p>
+      <ul class="ticks">
+        <li><b>🥗</b> Персонально під ваш тиждень</li>
+        <li><b>🤍</b> Разом із партнером у режимі «Команда»</li>
+      </ul>
+    </div>
+    <div class="shot reveal"><img src="store-5.png" alt="Екран плану харчування" loading="lazy"></div>
+  </div></section>
+
+  <!-- PRIVACY BAND -->
+  <section class="privacy" id="privacy"><div class="wrap">
+    <div class="head reveal">
+      <h2 class="serif">Ваші дані, ваш телефон, ваші правила</h2>
+      <p>Приватність тут не опція, а основа. Найчутливіше не покидає ваш пристрій, а те, чим ви ділитеся, захищене.</p>
+    </div>
+    <div class="pcards">
+      <div class="pcard reveal"><div class="ic">📱</div><h3>Спершу локально</h3>
+        <p>Записи, документи й фото зберігаються на вашому iPhone, а не на наших серверах.</p></div>
+      <div class="pcard reveal"><div class="ic">🔐</div><h3>Шифрування</h3>
+        <p>Спільний медархів захищений наскрізним шифруванням. Ключ лишається у вас.</p></div>
+      <div class="pcard reveal"><div class="ic">🚫</div><h3>Без реклами</h3>
+        <p>Жодних рекламних трекерів чи продажу даних. Ви не товар.</p></div>
+    </div>
+  </div></section>
+
+  <!-- FINAL CTA -->
+  <section class="final"><div class="wrap reveal">
+    <h2 class="serif">Пройдіть цей шлях не самі</h2>
+    <p>Безкоштовно, українською, з турботою про вас і малюка.</p>
+    <a class="btn" href="https://apps.apple.com/app/id6778955427">Завантажити в App Store</a>
+  </div></section>
+</main>
+
+<footer><div class="wrap foot-in">
+  <div>© 2026 Максим Жук · Маля(та)</div>
+  <nav class="foot-links">
+    <a href="https://maxxxximus.github.io/malya-privacy/">Політика конфіденційності</a>
+    <a href="terms.html">Умови користування</a>
+    <a href="mailto:avtoritiet@gmail.com">Контакт</a>
+  </nav>
+</div></footer>
+
+<script>
+  (function(){
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var els = document.querySelectorAll('.reveal');
+    if(reduce || !('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    },{threshold:.15});
+    els.forEach(function(e){io.observe(e)});
+  })();
+</script>
+</body>
+</html>
